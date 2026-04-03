@@ -1,4 +1,4 @@
-## 🔧 Liste d'ulitaires en ligne utiles
+## 🔧 Liste d'utilitaires en ligne utiles
 
 * Création de diagrammes UML: https://plantuml.com/fr/
 
